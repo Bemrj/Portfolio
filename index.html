@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RJ CABALLERO - Front End Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" type="text/css" href="style.css">
+      
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full glass-effect z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 photoshop-accent rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-semibold">RJ CABALLERO</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                
+                <button class="md:hidden">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-20 w-64 h-64 rounded-full photoshop-gradient opacity-30 blur-xl"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 rounded-full photoshop-gradient opacity-20 blur-xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 text-center z-10">
+            <div class="floating mb-8">
+                <div class="w-32 h-32 mx-auto photoshop-gradient rounded-full p-1">
+                    <div class="w-full h-full bg-gray-800 rounded-full flex items-center justify-center">
+                        <img src="a1.jpg" 
+                        alt="RJ Caballero - Professional front end developer portrait with modern stylish appearance" 
+                        class="w-28 h-28 rounded-full object-cover" 
+                        onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22 fill=%22currentColor%22%3E%3Cpath d=%22M10 12a2 2 0 100-4 2 2 0 000 4z%22/%3E%3Cpath fill-rule=%22evenodd%22 d=%22M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z%22 clip-rule=%22evenodd%22/%3E%3C/svg%3E';">  </div>
+                </div>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                <span class="photoshop-gradient bg-clip-text text-transparent">RJ CABALLERO</span>
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-300 mb-8">
+                Front End Developer & UI/UX Enthusiast
+            </p>
+            
+            <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-12">
+                Crafting exceptional digital experiences with modern web technologies. 
+                Passionate about clean code, responsive design, and user-centered interfaces.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="px-8 py-3 photoshop-accent hover:bg-blue-600 text-white rounded-lg font-medium transition-colors duration-300">
+                    View My Work
+                </a>
+                <a href="#contact" class="px-8 py-3 border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white rounded-lg font-medium transition-colors duration-300">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
+            <div class="animate-bounce">
+                <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">About Me</h2>
+                <div class="w-20 h-1 photoshop-gradient mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="glass-effect p-6 rounded-2xl">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b36ab9a6-87e4-41b9-b15c-20db19614bed.png" 
+                             alt="RJ Caballero working on modern development setup with multiple monitors and coding environment" 
+                             class="w-full h-auto rounded-lg" 
+                             onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 20 20%22 fill=%22currentColor%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z%22 clip-rule=%22evenodd%22/%3E%3C/svg%3E';">
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Hello! I'm RJ</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        I'm a passionate Front End Developer with expertise in creating modern, responsive, 
+                        and user-friendly web applications. With a strong foundation in HTML, CSS, and JavaScript, 
+                        I specialize in turning complex problems into simple, beautiful, and intuitive designs.
+                    </p>
+                    
+                    <p class="text-gray-300 mb-8 leading-relaxed">
+                        My approach combines technical expertise with creative thinking to deliver solutions 
+                        that not only look great but also provide exceptional user experiences. I'm constantly 
+                        learning and adapting to new technologies to stay at the forefront of web development.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="tooltip" data-tooltip="Years of Experience">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-blue-400 mb-2">3+</div>
+                                <div class="text-gray-400">Years Experience</div>
+                            </div>
+                        </div>
+                        <div class="tooltip" data-tooltip="Projects Completed">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-blue-400 mb-2">50+</div>
+                                <div class="text-gray-400">Projects Done</div>
+                            </div>
+                        </div>
+                        <div class="tooltip" data-tooltip="Happy Clients">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-blue-400 mb-2">30+</div>
+                                <div class="text-gray-400">Happy Clients</div>
+                            </div>
+                        </div>
+                        <div class="tooltip" data-tooltip="Open Source Contributions">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-blue-400 mb-2">15+</div>
+                                <div class="text-gray-400">Contributions</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Technical Skills</h2>
+                <div class="w-20 h-1 photoshop-gradient mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-8">Frontend Technologies</h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">HTML5 & CSS3</span>
+                                <span class="text-blue-400">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">JavaScript</span>
+                                <span class="text-blue-400">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">React.js</span>
+                                <span class="text-blue-400">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Vue.js</span>
+                                <span class="text-blue-400">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold mb-8">Tools & Frameworks</h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Tailwind CSS</span>
+                                <span class="text-blue-400">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Git & GitHub</span>
+                                <span class="text-blue-400">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 87%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Figma & Adobe XD</span>
+                                <span class="text-blue-400">83%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 83%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-medium">Webpack & Vite</span>
+                                <span class="text-blue-400">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress photoshop-gradient" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+                <div class="w-20 h-1 photoshop-gradient mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card glass-effect rounded-2xl overflow-hidden">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b24f65e6-5e32-4b61-8a0d-a37906a9b84c.png" 
+                             alt="Modern e-commerce dashboard interface with analytics and product management features" 
+                             class="w-full h-48 object-cover" 
+                             onerror="this.onerror=null; this.style.display='none';">
+                        <div class="absolute top-4 right-4 px-3 py-1 photoshop-accent text-sm rounded-full">
+                            React
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3">E-Commerce Dashboard</h3>
+                        <p class="text-gray-300 mb-4">A comprehensive admin dashboard for managing online stores with real-time analytics and inventory tracking.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-700 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-gray-700 text-sm rounded-full">Chart.js</span>
+                            <span class="px-3 py-1 bg-gray-700 text-sm rounded-full">Tailwind</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-400 hover:text-blue-300">Live Demo</a>
+                            <a href="#" class="text-gray-400 hover:text-white">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-effect rounded-2xl overflow-hidden">
+                    <div class="relative">
+                        <img src="a2.png" 
+                             alt="Modern e-commerce dashboard interface with analytics and product management features" 
+                             class="w-full h-48 object-cover" 
+                             onerror="this.onerror=null; this.style.display='none';">
+                        <div class="absolute top-4 right-4 px-3 py-1 photoshop-accent text-sm rounded-full">
+                            React
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-3">Programming E-learning system</h3>
+                        <p class="text-gray-300 mb-4">A comprehensive admin dashboard for managing online stores with real-time analytics and inventory tracking.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-gray-700 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-gray-700 text-sm rounded-full">Chart.js</span>
+                            <span class="px-3 py-1 bg-gray-700 text-sm rounded-full">Tailwind</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-blue-400 hover:text-blue-300">Live Demo</a>
+                            <a href="#" class="text-gray-400 hover:text-white">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Add similar structure for other projects -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+                <div class="w-20 h-1 photoshop-gradient mx-auto"></div>
+                <p class="text-gray-400 mt-4">Feel free to reach out for collaborations or just a friendly hello!</p>
+            </div>
+            
+            <div class="max-w-2xl mx-auto">
+                <div class="text-center mb-8">
+                    <p class="text-gray-300">
+                        <strong>Email:</strong> <a href="mailto:caballerorj13@gmail.com" class="text-blue-400 hover:underline">caballerorj13@gmail.com</a>
+                    </p>
+                    <p class="text-gray-300">
+                        <strong>Contact Number:</strong> <a href="tel:+639770659950" class="text-blue-400 hover:underline">09770659950</a>
+                    </p>
+                </div>
+                
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-gray-300 mb-2">Name</label>
+                        <input type="text" id="name" name="name" required 
+                               class="w-full px-4 py-3 bg-gray-800 text-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    
+                    <div>
+                        <label for="email" class="block text-gray-300 mb-2">Email</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full px-4 py-3 bg-gray-800 text-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    
+                    <div>
+                        <label for="message" class="block text-gray-300 mb-2">Message</label>
+                        <textarea id="message" name="message" rows="5" required 
+                                  class="w-full px-4 py-3 bg-gray-800 text-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" 
+                                class="px-8 py-3 photoshop-accent hover:bg-blue-600 text-white rounded-lg font-medium transition-colors duration-300">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+
+

@@ -1,0 +1,9 @@
+# Code Citations
+
+## License: Apache_2_0
+https://github.com/kolplattformen/skolplattformen/tree/5cdd2cf5d05925e4de8100ec78b58f5ed1a291db/packages/site/components/Timeline.js
+
+```
+-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1
+```
+
